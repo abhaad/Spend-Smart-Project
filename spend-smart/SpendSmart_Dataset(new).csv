@@ -1,0 +1,61 @@
+﻿Date,Merchant,Amount,Category,Payment_Method,City
+2026-01-01,Zomato,420,Food,UPI,Mumbai
+2026-01-01,Uber,310,Travel,UPI,Mumbai
+2026-01-02,Starbucks,280,Food,Card,Mumbai
+2026-01-02,Amazon,1499,Shopping,Card,Mumbai
+2026-01-03,Netflix,649,Subscriptions,Card,Mumbai
+2026-01-03,Big Bazaar,2150,Groceries,UPI,Mumbai
+2026-01-04,Swiggy,510,Food,UPI,Mumbai
+2026-01-04,BookMyShow,750,Entertainment,Card,Mumbai
+2026-01-05,Uber,430,Travel,UPI,Mumbai
+2026-01-05,Airtel,799,Bills,UPI,Mumbai
+2026-01-06,Zomato,620,Food,UPI,Mumbai
+2026-01-06,Nykaa,1899,Shopping,Card,Mumbai
+2026-01-07,DMart,3200,Groceries,UPI,Mumbai
+2026-01-07,Metro,200,Travel,Cash,Mumbai
+2026-01-08,Swiggy,480,Food,UPI,Mumbai
+2026-01-08,Amazon,999,Shopping,Card,Mumbai
+2026-01-09,Spotify,119,Subscriptions,Card,Mumbai
+2026-01-09,Uber,390,Travel,UPI,Mumbai
+2026-01-10,KFC,670,Food,Card,Mumbai
+2026-01-10,PVR Cinemas,1200,Entertainment,Card,Mumbai
+2026-01-11,Zomato,530,Food,UPI,Mumbai
+2026-01-11,Decathlon,2499,Shopping,Card,Mumbai
+2026-01-12,Uber,460,Travel,UPI,Mumbai
+2026-01-12,Electricity Bill,1850,Bills,NetBanking,Mumbai
+2026-01-13,Swiggy,590,Food,UPI,Mumbai
+2026-01-13,Big Bazaar,1850,Groceries,UPI,Mumbai
+2026-01-14,Amazon Prime,299,Subscriptions,Card,Mumbai
+2026-01-14,Uber,520,Travel,UPI,Mumbai
+2026-01-15,McDonalds,430,Food,Cash,Mumbai
+2026-01-15,Myntra,2599,Shopping,Card,Mumbai
+2026-01-16,Zomato,610,Food,UPI,Mumbai
+2026-01-16,Uber,470,Travel,UPI,Mumbai
+2026-01-17,Swiggy,720,Food,UPI,Mumbai
+2026-01-17,PVR Cinemas,950,Entertainment,Card,Mumbai
+2026-01-18,DMart,2950,Groceries,UPI,Mumbai
+2026-01-18,Uber,510,Travel,UPI,Mumbai
+2026-01-19,Starbucks,350,Food,Card,Mumbai
+2026-01-19,Netflix,649,Subscriptions,Card,Mumbai
+2026-01-20,Zomato,540,Food,UPI,Mumbai
+2026-01-20,Amazon,3499,Shopping,Card,Mumbai
+2026-01-21,Uber,380,Travel,UPI,Mumbai
+2026-01-21,Airtel,799,Bills,UPI,Mumbai
+2026-01-22,Swiggy,460,Food,UPI,Mumbai
+2026-01-22,BookMyShow,680,Entertainment,Card,Mumbai
+2026-01-23,Nykaa,1299,Shopping,Card,Mumbai
+2026-01-23,Metro,200,Travel,Cash,Mumbai
+2026-01-24,Zomato,590,Food,UPI,Mumbai
+2026-01-24,Big Bazaar,2450,Groceries,UPI,Mumbai
+2026-01-25,Uber,620,Travel,UPI,Mumbai
+2026-01-25,Spotify,119,Subscriptions,Card,Mumbai
+2026-01-26,Swiggy,530,Food,UPI,Mumbai
+2026-01-26,PVR Cinemas,1400,Entertainment,Card,Mumbai
+2026-01-27,Amazon,1799,Shopping,Card,Mumbai
+2026-01-27,Electricity Bill,2100,Bills,NetBanking,Mumbai
+2026-01-28,Zomato,480,Food,UPI,Mumbai
+2026-01-28,Uber,450,Travel,UPI,Mumbai
+2026-01-29,DMart,3100,Groceries,UPI,Mumbai
+2026-01-29,Netflix,649,Subscriptions,Card,Mumbai
+2026-01-30,McDonalds,390,Food,Cash,Mumbai
+2026-01-30,Myntra,3200,Shopping,Card,Mumbai
